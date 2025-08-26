@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<panorama appversion="6.1.13" id="node1" apprev="18080">
+  <input leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" width="1024" overlap="1" leveltilesize="510" height="1024" levelingroll="0" levelbiashidpi="1.000" levelbias="0.400" levelingpitch="0">
+    <level preload="0" width="1024" height="1024" predecode="0"/>
+    <level preload="0" width="512" height="512" predecode="0"/>
+    <level preload="1" width="256" height="256" predecode="1"/>
+    <preview strip="1" color="0x808080"/>
+  </input>
+  <view pannorth="0" fovmode="0">
+    <start tilt="0" pan="0" fov="70" projection="4"/>
+    <flyin tilt="-90" pan="0" fov="170" projection="9"/>
+    <min tilt="-90" pan="0" fovpixel="2"/>
+    <max tilt="90" pan="360" fov="120" fovfisheye="360" fovstereographic="270" scaletofit="1"/>
+  </view>
+  <userdata source="" nodeid="node1" customnodeid="" copyright="" comment="" heading="0" tags="RENDERS" datetime="" description="" longitude="" title="" author="" latitude="" info=""/>
+  <hotspots width="180" height="20" wordwrap="1">
+    <label backgroundalpha="1" enabled="1" width="180" textcolor="0x000000" height="20" backgroundcolor="0xffffff" textalpha="1" wordwrap="1" border="1" borderradius="1" borderalpha="1" bordercolor="0x000000" background="1"/>
+    <polystyle backgroundalpha="0.25098" mode="0" handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff"/>
+  </hotspots>
+  <media/>
+  <transition softedge="0" zoomfov="20" zoomspeed="2" zoomoutpause="1" enabled="1" blendtime="1" zoomafteroutfov="20" zoomafterinfov="90" zoomin="0" type="crossdissolve" zoomout="0" blendcolor="0x000000"/>
+  <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+  <control invertwheel="0" speedwheel="1" invertcontrol="1" contextvr="1" sensitivity="8" dblclickfullscreen="0" contextprojections="0" hideabout="0" contextfullscreen="1" lockedmouse="0" lockedwheel="0" lockedkeyboardzoom="0" rubberband="0" simulatemass="1" lockedkeyboard="0"/>
+</panorama>
